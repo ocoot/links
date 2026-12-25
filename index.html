@@ -190,6 +190,11 @@
   }
   .pill:hover .go{transform:translateY(-50%) translate(2px,-2px);color:var(--ink)}
 
+  .pill.scam{border-color:rgba(220,38,38,.75);background:rgba(220,38,38,.14);cursor:not-allowed}
+  .pill.scam:hover{background:rgba(220,38,38,.14);transform:none;box-shadow:none}
+  .t-scam{background:#dc2626;color:#fff}
+  .scam-badge{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:#dc2626;color:#fff;font-size:11px;font-weight:700;letter-spacing:.12em;vertical-align:2px}
+  .pill.scam .pill-label{text-decoration:line-through;text-decoration-color:rgba(220,38,38,.8);text-decoration-thickness:2px}
   .themes{margin-top:46px;text-align:center}
   .themes p{margin:0 0 14px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
   .dots{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
@@ -321,13 +326,6 @@
         <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>
       </a>
 
-      <a class="pill" href="go/earnify.html" target="_blank" rel="noopener noreferrer" data-goatcounter-click="klik-earnify" data-goatcounter-title="Earnify" data-goatcounter-no-session="1">
-        <span class="thumb t-er" aria-hidden="true">E</span>
-        <span class="pill-text">
-          <span class="pill-label">Earnify</span>
-        </span>
-        <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>
-      </a>
 
     </div>
   </section>
@@ -355,6 +353,19 @@
         </span>
         <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg>
       </a>
+    </div>
+  </section>
+
+
+  <section class="group" aria-labelledby="g-scam">
+    <h2 id="g-scam">⚠️ SCAM — Jangan Join</h2>
+    <div class="links">
+      <div class="pill scam" role="note" aria-label="Earnify SCAM, link dihapus">
+        <span class="thumb t-scam" aria-hidden="true">!</span>
+        <span class="pill-text">
+          <span class="pill-label">Earnify<span class="scam-badge">SCAM</span></span>
+        </span>
+      </div>
     </div>
   </section>
 
